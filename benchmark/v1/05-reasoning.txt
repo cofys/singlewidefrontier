@@ -1,0 +1,5 @@
+Answer each puzzle with just the final answer after the work. Be brief.
+
+1. A plow route takes 40 minutes. A driver does 6 routes, with a 10-minute break between routes (not after the last one). How many minutes total?
+2. If all Blorps are Razzies and all Razzies are Lazzies, are all Blorps definitely Lazzies? Yes or no.
+3. A tank holds 900 liters. It drains at 15 liters per minute but refills at 9 liters per minute at the same time. Starting full, how many minutes until it is empty?

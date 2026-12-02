@@ -1,0 +1,9 @@
+Okay, I need to write a Python function called median_of_three that takes three numbers a, b, c and returns their median. The median is the middle number when they are sorted in order. Also, I can't use the sorted() function, so I have to find another way to determine the median.
+
+Hmm, let's think about how to find the median without using sorted. One approach is to compare the three numbers and find the smallest and largest, then pick the middle one. Alternatively, I can use some mathematical operations or conditions to determine which number is the median.
+
+Wait, another idea: the median is the number that is neither the smallest nor the largest. So, if I can find the smallest and largest, the median is the one that's in the middle.
+
+Let me outline the steps. First, I'll compare a, b, and c. I can check each number to see if it's the smallest, then the next, and so on.
+
+Alternatively, I can use the fact that the median is the number that is greater than or equal to the other two. So, for example, if a is the median, then a >= b and a >= c. Similarly, if b is the median, then b <= a and

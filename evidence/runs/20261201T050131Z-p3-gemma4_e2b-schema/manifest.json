@@ -1,0 +1,48 @@
+{
+  "run_id": "20261201T050131Z-p3-gemma4_e2b-schema",
+  "model": "gemma4:e2b",
+  "experiment": "schema",
+  "started_utc": "2026-12-01T05:01:31.537722+00:00",
+  "options": {
+    "temperature": 0.0,
+    "num_predict": 256,
+    "num_ctx": 4096,
+    "num_gpu": 0
+  },
+  "harness_sha256": "c8e27737546dec82092cd84b6ed5057e246f4988d8e2bcd7be60457bfbd8afd2",
+  "prompt_sha256": "26b5dcfca3dd8fc7668982b0a1e7b2f043c29060c689cded594ba3ecd69486bf",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "type": "string",
+        "description": "The individual person who owes the money (the customer billed on the invoice)"
+      },
+      "date": {
+        "type": "string",
+        "description": "The invoice date"
+      },
+      "total_due": {
+        "type": "string",
+        "description": "The total amount due, exactly as shown"
+      },
+      "vendor": {
+        "type": "string",
+        "description": "The company that issued the invoice (the business being paid)"
+      },
+      "due_status": {
+        "type": "string",
+        "description": "The due status shown on the invoice"
+      }
+    },
+    "required": [
+      "name",
+      "date",
+      "total_due",
+      "vendor",
+      "due_status"
+    ]
+  },
+  "elapsed_s": 462.0,
+  "finished_utc": "2026-12-01T05:09:13.900837+00:00"
+}

@@ -1,0 +1,11 @@
+Alright, let's tackle this classification task. I need to categorize each message into one of four options: BILLING, BUG, PRAISE, or OTHER. Each message is a single line, so I have to decide the category for each one without any extra text.
+
+Starting with the first message: "Your app charged my card twice this month and I want a refund." Hmm, this seems like a problem related to billing. The user is complaining about their card being charged twice, which is a billing issue. So, I'll classify this as BILLING.
+
+Next, the second message: "The new dashboard is genuinely great, loads way faster now." This sounds positive and constructive. The user is praising the new dashboard, which is a compliment. So, this should be PRAISE.
+
+Third message: "Since the update, the export button does nothing when I click it." This is a bit confusing. The user is reporting a bug where the export button doesn't work after an update. So, this is a BUG.
+
+Lastly, the fourth message: "What are your office hours on Saturdays?" This is a question, not a message that needs classification. It's asking for information, so it doesn't fit into any of the four categories. Therefore, it should be OTHER.
+
+I think that covers all the messages. Each one is clearly categorized without any ambiguity. I just need to make sure I don't miss any details and stick strictly to the four options provided.

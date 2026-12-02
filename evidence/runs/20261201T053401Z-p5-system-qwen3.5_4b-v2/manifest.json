@@ -1,0 +1,70 @@
+{
+  "run_id": "20261201T053401Z-p5-system-qwen3.5_4b-v2",
+  "model": "qwen3.5:4b",
+  "experiment": "system",
+  "stack": "think=false, num_gpu=0, calculator loop on 05-reasoning only",
+  "started_utc": "2026-12-01T05:34:01.739375+00:00",
+  "options": {
+    "temperature": 0.0,
+    "num_predict": 256,
+    "num_ctx": 4096,
+    "num_gpu": 0
+  },
+  "harness_sha256": "5c375da3f2503d6b3f8a99847bcf97331523d2c845ea11ea6b527c30c7344ac2",
+  "results": [
+    {
+      "task": "01-blurb",
+      "prompt_sha256": "01b11d0e7087fb57e81868ad43951a895bef4d799e0f2b29c4470a2ac1304083",
+      "gen_tok_s": 5.15,
+      "elapsed_s": 173.3
+    },
+    {
+      "task": "02-extraction",
+      "prompt_sha256": "3510b44ba93c69d0ccba71e915c74663d6de6acf5f5510c62f335b9f50e78d90",
+      "gen_tok_s": 5.15,
+      "elapsed_s": 22.7
+    },
+    {
+      "task": "03-triage",
+      "prompt_sha256": "732cf7bda0217039908e7317364180100387c70d957dce20a4757ba34652bb39",
+      "gen_tok_s": 5.31,
+      "elapsed_s": 14.6
+    },
+    {
+      "task": "04-summary",
+      "prompt_sha256": "01d41c5cf8cf73a1c16d1ad1f4e48bf0c1dada0f1ed8837ceadf5e474066345b",
+      "gen_tok_s": 5.13,
+      "elapsed_s": 28.2
+    },
+    {
+      "task": "05-reasoning",
+      "prompt_sha256": "e2d5ecc509f7f681118ce602fb8171e184e81e0a5443d5ce6cbeb7d99da7c466",
+      "calc_lines": [
+        "14 * (3 + 2 - 45/60) = 59.5",
+        "FALSE = ERROR (disallowed: Name(id='FALSE', ctx=Load()))",
+        "480 / (2 * 60) = 4.0"
+      ],
+      "gen_tok_s": 5.43,
+      "elapsed_s": 28.9
+    },
+    {
+      "task": "06-code",
+      "prompt_sha256": "a9693c9df1c0fb8717b151a3f56050a51bda960e33f2c4d8a15c293628e39e83",
+      "gen_tok_s": 5.16,
+      "elapsed_s": 36.3
+    },
+    {
+      "task": "07-longdoc",
+      "prompt_sha256": "95a02779ad0761434e4cf44b5d1ed4c5c807f15ae7791f2da407a997f70f17c7",
+      "gen_tok_s": 5.08,
+      "elapsed_s": 104.8
+    },
+    {
+      "task": "08-instructions",
+      "prompt_sha256": "a21e827296b2df4ed9e5577e6ac0582f293885c0b78709d316edfe40e0f95f64",
+      "gen_tok_s": 5.29,
+      "elapsed_s": 10.9
+    }
+  ],
+  "finished_utc": "2026-12-01T05:41:01.804207+00:00"
+}

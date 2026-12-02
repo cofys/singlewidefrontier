@@ -1,0 +1,5 @@
+Answer each question briefly, numbered, with just the final answer for each.
+
+1. A crew loads 14 driveways per hour. They work 3 hours, take a 45-minute unpaid lunch, then work 2 more hours. How many driveways total?
+2. Some Zibs are Zabs. All Zabs are Zobs. Is it definitely true that some Zibs are Zobs? Yes or no.
+3. A tank drains 480 liters in 2 hours at a constant rate. How many liters per minute is that?

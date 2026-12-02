@@ -1,0 +1,9 @@
+Okay, so I need to extract specific fields from the provided invoice document. The user has given me a JSON object with keys: name, date, total_due, vendor, due_status. I should only include these keys and nothing else.
+
+First, I'll read through the document carefully. The document starts with "INVOICE #4471 — Miller Parts Supply. Issued March 3, 2026 to J. Alvarez." So the name is Miller Parts Supply, the date is March 3, 2026. The vendor is clearly J. Alvarez.
+
+Next, the total_due is listed as $115.75. The payment terms are "Net 30," and the due_status is "OVERDUE" as of April 15, 2026.
+
+I need to make sure I don't include any extra text or other fields. So I'll structure the JSON with these five fields, each corresponding to the ones the user specified. I'll double-check each field to ensure accuracy. The name is straightforward, the date is in the correct format, the total_due is a number, vendor is a name, and due_status is a status.
+
+I think that's all. I

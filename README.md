@@ -1,1 +1,98 @@
-IyBTaW5nbGV3aWRlIEZyb250aWVyCgoqKkhvdyBtdWNoIHVzZWZ1bCBpbnRlbGxpZ2VuY2UgZml0cyBpbiBhIDQgR0IgbGFwdG9wPyoqCgpUaGlzIGlzIGEgcHVibGljLCBmdWxseSByZXByb2R1Y2libGUgZXhwZXJpbWVudCBsb2cuIEV2ZXJ5IG51bWJlciBoZXJlIGNvbWVzIGZyb20gYSBzYXZlZCBydW46IHJhdyBtb2RlbCBvdXRwdXRzLCBoYXNoZWQgbWFuaWZlc3RzLCBmcm96ZW4gYmVuY2htYXJrIHByb21wdHMuIElmIHlvdSBkb3VidCBhIGNsYWltLCB0aGUgZXZpZGVuY2UgaXMgaW4gYGV2aWRlbmNlL2AgYW5kIHRoZSB2ZXJpZmljYXRpb24gbWV0aG9kIGlzIGluIFtQUk9WRU5BTkNFLm1kXShQUk9WRU5BTkNFLm1kKS4KCiMjIFRoZSBtaXNzaW9uCgpUd28gcXVlc3Rpb25zLCBwdXJzdWVkIHdpdGggbWVhc3VyZW1lbnRzIGluc3RlYWQgb2YgdmliZXM6CgoxLiAqKkhvdyB1c2VmdWwgY2FuIGEgdGlueSBtb2RlbCBiZSBtYWRlPyoqIEEgMeKAkzJCIHBhcmFtZXRlciBtb2RlbCBvbiBpdHMgb3duIGlzIGEgdG95LiBTdXJyb3VuZGVkIGJ5IHRoZSByaWdodCBzeXN0ZW0g4oCUIHRvb2wgbG9vcHMsIHN0cnVjdHVyZWQgcGFzc2VzLCBob25lc3QgY29uZmlndXJhdGlvbiDigJQgaG93IG11Y2ggcmVhbCB3b3JrIGNhbiBpdCBhY3R1YWxseSBkbz8KMi4gKipIb3cgZmFyIGRvd24gY2FuIGEgYmlnZ2VyIG1vZGVsIGJlIHB1c2hlZD8qKiBBIG1vZGVsIHRoYXQgYmVuY2htYXJrcyB3ZWxsIG9uIGEgd29ya3N0YXRpb24gaXMgdW5pbnRlcmVzdGluZy4gV2hlcmUgZXhhY3RseSBpcyB0aGUgZmxvb3Ig4oCUIHRoZSB3ZWFrZXN0IGhhcmR3YXJlIG9uIHdoaWNoIGEgM+KAkzRCIG1vZGVsIHN0aWxsIGxvYWRzLCBydW5zLCBhbmQgcHJvZHVjZXMgd29yayB3b3J0aCBoYXZpbmc/CgpUaGUgd29ya2xvYWQgaXMgZGVsaWJlcmF0ZWx5IHVuZ2xhbW9yb3VzOiBkcmFmdGluZywgZGF0YSBleHRyYWN0aW9uLCBtZXNzYWdlIHRyaWFnZSwgc3VtbWFyaXphdGlvbiwgbXVsdGktc3RlcCByZWFzb25pbmcsIGFuZCBzbWFsbCBjb2RlIHRhc2tzIOKAlCB0aGUgZ3J1bnQgd29yayB0aGF0IG1ha2VzIHVwIG1vc3Qgb2Ygd2hhdCBwZW9wbGUgYWN0dWFsbHkgYXNrIG1vZGVscyB0byBkby4gU2NvcmVzIGFyZSByZXBvcnRlZCAqKmJhcmUqKiAodGhlIG1vZGVsIGFsb25lKSBhbmQgKiphc3Npc3RlZCoqICh0aGUgbW9kZWwgcGx1cyBzY2FmZm9sZGluZykgaW4gc2VwYXJhdGUgY29sdW1ucywgYWx3YXlzLiBUaGUgaGVhZGxpbmUgbnVtYmVyIGlzIHRoZSBiYXJlIG9uZS4KCiMjIFRoZSBoYXJkd2FyZQoKTm8gY2xvdWQuIE5vIEdQVSBidWRnZXQuIFR3byBtYWNoaW5lcyB0aGF0IHdlcmUgYWxyZWFkeSBpbiB0aGUgaG91c2U6CgojIyMgInNpbmdsZXdpZGUiIOKAlCB0aGUgdGFyZ2V0IHNwZWMKfCB8IHwKfC0tLXwtLS18CnwgQ1BVIHwgSW50ZWwgUGVudGl1bSBOMzUzMCAoMjAxNCwgNCBjb3Jlcywgbm8gQVZYMikgfAp8IFJBTSB8IDQgR0IgcGh5c2ljYWwgKOKJiDMuMyBHQiB1c2FibGUpIHwKfCBEaXNrIHwgU3Bpbm5pbmcgSEREIHwKfCBNb2RlbCBidWRnZXQgfCAyLjUgR0IgaGFyZCBjYXAgKHN5c3RlbWQtZW5mb3JjZWQpLCB+MiBHQiByZWFsaXN0aWMgfAp8IFJvbGUgfCBUaGUgYmVuY2guIElmIGl0IHdvcmtzIGhlcmUsIGl0IHdvcmtzIG9uIGFueSBzdXJ2aXZpbmcgb2xkIGxhcHRvcCB8CgojIyMgImRvdWJsZXdpZGUiIOKAlCB0aGUgcmVmZXJlbmNlIHRpZXIKfCB8IHwKfC0tLXwtLS18CnwgQ1BVIHwgSW50ZWwgQ29yZSBpMy03MTAwICgyMDE3LCAyIGNvcmVzIC8gNCB0aHJlYWRzKSB8CnwgUkFNIHwgOCBHQiB8CnwgR1BVIHwgR1QgNzMwIChwcmVzZW50LCBhbmQg4oCUIHNlZSBmaW5kaW5ncyDigJQgYSBsaWFiaWxpdHkpIHwKfCBSb2xlIHwgUmVmZXJlbmNlIHJlc3VsdHMsIFBoYXNlcyAx4oCTNS4gTm93IGEgcHJvZHVjdGlvbiBtYWNoaW5lOyB0aGUgbGFiIG5vIGxvbmdlciBydW5zIG9uIGl0IHwKCkluZmVyZW5jZSBpcyBbT2xsYW1hXShodHRwczovL29sbGFtYS5jb20pIHRocm91Z2hvdXQsIENQVS1vbmx5IHVubGVzcyBzdGF0ZWQuIE1vZGVscyBhcmUgb2ZmLXRoZS1zaGVsZiBvcGVuIHdlaWdodHMgYXQgUTQgcXVhbnRpemF0aW9uIHVubGVzcyBzdGF0ZWQuCgojIyBIZWFkbGluZSByZXN1bHRzCgpGcm96ZW4gYmVuY2htYXJrIHYxOiA2IHdvcmtsb2FkIHRhc2tzLCBtYXggc2NvcmUgMjYgKHJ1YnJpYyBpbiBgYmVuY2htYXJrL3YxL0VYUEVDVEVELm1kYCkuCgoqKlJlZmVyZW5jZSB0aWVyIChpMy03MTAwLCA4IEdCKToqKgp8IFNldHVwIHwgU2NvcmUgfCBTcGVlZCB8CnwtLS18LS0tfC0tLXwKfCBsbGFtYTMuMjozYiwgbmFpdmUgZGVmYXVsdHMgfCAyMC8yNiB8IDIuMSB0b2svcyB8CnwgbGxhbWEzLjI6M2IsIEdQVSBvZmZsb2FkIGRpc2FibGVkIHwgMjAvMjYgfCAqKjguMSB0b2svcyoqIHwKfCBxd2VuMy41OjRiLCB0aGlua2luZyBvZmYgfCAyNC8yNiB8IDUuMyB0b2svcyB8CnwgcXdlbjMuNTo0YiArIGNhbGN1bGF0b3IgbG9vcCwgaW50ZWdyYXRlZCBzeXN0ZW0gcnVuIHwgKioyNi8yNioqIHwgNS4zIHRvay9zIHwKCioqVGFyZ2V0IHRpZXIgKFBlbnRpdW0gTjM1MzAsIDQgR0IsIDIuNSBHQiBjYXApOioqCnwgU2V0dXAgfCBTY29yZSB8IFNwZWVkIHwKfC0tLXwtLS18LS0tfAp8IGxsYW1hMy4yOjFiLCBiYXJlIHwgMTcvMjYgfCAyLjkgdG9rL3MgfAp8IHF3ZW4yLjU6MS41YiwgYmFyZSB8IDE2LzI2IHwgMi4wIHRvay9zIHwKfCBnZW1tYTM6MWIsIGJhcmUgfCAxNi8yNiB8IDEuNiB0b2svcyB8CnwgbGxhbWEzLjI6M2IgfCAqKmNhbm5vdCBzdGFydCoqIOKAlCBsb2FkZXIgdGltZXMgb3V0IGFmdGVyIDEgaCBhdCAyLjI0IEdCIFJTUyB8IOKAlCB8CgpGdWxsIHRhYmxlcyBhbmQgcGVyLXRhc2sgYnJlYWtkb3ducyBpbiBgcmVzdWx0cy9gLiBEaXN0aWxsZWQgbGVzc29ucyBpbiBbRklORElOR1MubWRdKEZJTkRJTkdTLm1kKS4KCiMjIEZpbmRpbmdzLCBpbiBvbmUgYnJlYXRoCgotIEEgd2VhayBkaXNjcmV0ZSBHUFUgc2lsZW50bHkgam9pbmluZyB0aGUgaW5mZXJlbmNlIGxvb3AgY29zdCB+NMOXIHNwZWVkLiBDaGVjayBgb2xsYW1hIHBzYCBiZWZvcmUgYmVsaWV2aW5nIGFueSBiYXNlbGluZS4KLSAyMDI2ICJ0aGlua2luZyIgbW9kZWxzIGF0IHNtYWxsIG91dHB1dCBidWRnZXRzIHNjb3JlIHplcm8gKmJ5IHNpbGVuY2UqIOKAlCB0aGUgYnVkZ2V0IGJ1cm5zIGluIHRoZSBoaWRkZW4gY2hhbm5lbC4gVGhpbmtpbmcgb2ZmLCB0aGV5IHRvb2sgdGhlIHRvcCB0aHJlZSBwbGFjZXMuCi0gQSBjYWxjdWxhdG9yIGxvb3AgKG1vZGVsIGVtaXRzIGV4cHJlc3Npb25zLCBoYXJuZXNzIGV2YWx1YXRlcywgcmVzdWx0cyByZXR1cm4pIHRvb2sgYSA0QiBtb2RlbCBmcm9tIDEvMyB0byAzLzMgb24gbXVsdGktc3RlcCByZWFzb25pbmcuIEF0IDFCIGl0IGRpZCBub3RoaW5nOiB0aGUgc21hbGwgbW9kZWwgc2V0IHVwIHRoZSB3cm9uZyBleHByZXNzaW9ucywgdGhlbiBvdmVycm9kZSB0aGUgY2FsY3VsYXRvcidzIGFuc3dlcnMgd2l0aCBpdHMgb3duIGd1ZXNzZXMuICoqVG9vbCB1c2UgcHJlc3VtZXMgYSBtb2RlbCB0aGF0IGRlZmVycyB0byB0b29scyDigJQgYW5kIGRlZmVyZW5jZSBzY2FsZXMgd2l0aCBzaXplLioqCi0gQXNraW5nICJ3aG8gaXNzdWVkIHRoaXMgLyB3aG8gaXMgaXQgZm9yPyIgaW4gYSBzZXBhcmF0ZSBwYXNzIGJlZm9yZSBleHRyYWN0aW5nIGZpeGVzIHRoZSBjbGFzc2ljIG5hbWUvdmVuZG9yIHN3YXAg4oCUIGZ1bGx5IGF0IDRCLCBoYWxmd2F5IGF0IDFCLgotIFNlbGYtY29uc2lzdGVuY3kgdm90aW5nICg1IHNhbXBsZXMsIG1ham9yaXR5IHJ1bGUpIGZhaWxlZCBhdCBldmVyeSBzaXplIHRlc3RlZC4gVGhlIGVycm9ycyBhcmUgc3lzdGVtYXRpYzsgdGhlIG1ham9yaXR5IGVsZWN0cyB0aGUgc2FtZSB3cm9uZyBhbnN3ZXIsIGF0IDXDlyB0aGUgY29zdC4KLSBPbiB0aGUgdGFyZ2V0IGhhcmR3YXJlIHRoZSBjZWlsaW5nIGlzIGxvYWQgdGltZSwgbm90IG1lbW9yeTogYSAzQiBtb2RlbCBmaXRzIGluIHRoZSBSQU0gYnVkZ2V0IGFuZCBzdGlsbCBuZXZlciBmaW5pc2hlcyBsb2FkaW5nLgoKIyMgUmVwb3NpdG9yeSBsYXlvdXQKCnwgUGF0aCB8IFdoYXQgaXQgaXMgfAp8LS0tfC0tLXwKfCBgRklORElOR1MubWRgIHwgVGhlIGRpc3RpbGxlZCBmaWVsZCBndWlkZSDigJQgZXZlcnkgY2xhaW0sIGl0cyBjb25kaXRpb25zLCBpdHMgZXZpZGVuY2UgfAp8IGBiZW5jaG1hcmsvYCB8IEZyb3plbiBwcm9tcHQgc2V0cyB2MSArIHYyIHdpdGggc2NvcmluZyBydWJyaWNzLiBOZXZlciBlZGl0ZWQ7IG5ldyB2ZXJzaW9ucyBnZXQgbmV3IGZvbGRlcnMgfAp8IGBoYXJuZXNzL2AgfCBUaGUgYmVuY2htYXJrIHJ1bm5lcnMuIFNtYWxsLCBzdGRsaWItb25seSBQeXRob24gfAp8IGByZXN1bHRzL2AgfCBQZXItcGhhc2Ugd3JpdGUtdXBzOiB0YWJsZXMsIHNjb3JlcywgYW5kIHRoZSByZWFzb25pbmcgYmVoaW5kIHRoZW0gfAp8IGBldmlkZW5jZS9gIHwgVGhlIHJhdyBydW4gZm9sZGVyczogb3V0cHV0cywgZnVsbCBBUEkgcmVzcG9uc2VzLCBTSEEtMjU2IG1hbmlmZXN0cyB8CnwgYFRJTUVMSU5FLm1kYCB8IEFwcGVuZC1vbmx5LCBoYXNoLWNoYWluZWQgbGFiIGxvZyDigJQgaW5jbHVkaW5nIHRoZSBmYWlsdXJlcyBhbmQgaW5jaWRlbnRzLCB1bmVkaXRlZCB8CnwgYFBST1ZFTkFOQ0UubWRgIHwgSG93IGFueSByZXN1bHQgaGVyZSBjYW4gYmUgaW5kZXBlbmRlbnRseSB2ZXJpZmllZCB8CgojIyBSZXByb2R1Y2UgaXQKCmBgYGJhc2gKb2xsYW1hIHB1bGwgbGxhbWEzLjI6MWIKcHl0aG9uMyBoYXJuZXNzL3J1bl9iZW5jaC5weSAtLW1vZGVsIGxsYW1hMy4yOjFiIC0tcHJvbXB0cyBiZW5jaG1hcmsvdjEgXAogIC0tb3V0IGV2aWRlbmNlL3J1bnMgLS1sYWJlbCBteS1ydW4gLS1udW0tcHJlZGljdCAyNTYgLS1udW0tZ3B1IDAgLS1udW0tY3R4IDIwNDgKIyBzY29yZSBhZ2FpbnN0IGJlbmNobWFyay92MS9FWFBFQ1RFRC5tZDsgdmVyaWZ5IHRoZSBydW4gZm9sZGVyIHdpdGggc2hhMjU2c3VtIC1jIFNIQTI1NlNVTVMKYGBgCgojIyBSdWxlcyB0aGlzIGxhYiBydW5zIGJ5CgotICoqQmFyZSBhbmQgYXNzaXN0ZWQgc2NvcmVzIGFyZSBuZXZlciBtZXJnZWQuKiogU2NhZmZvbGRpbmcgaXMgbGFiZWxlZCBhcyBhIHN5c3RlbSByZXN1bHQuCi0gKipUZXN0cyBhcmUgd3JpdHRlbiB0byBiZSBmYWlsZWQuKiogVHJhcHMsIGRlY295cywgYW5kIGRpc3RyYWN0b3JzIGFyZSBkZWxpYmVyYXRlOyBhIGJlbmNobWFyayB0aGUgc3RhY2sgYWNlcyBnZXRzIHJlcGxhY2VkIGJ5IGEgaGFyZGVyIG9uZS4KLSAqKkEgbmVnYXRpdmUgcmVzdWx0IGlzIGEgcmVzdWx0LioqIERlYWQgZW5kcyBhcmUgcHVibGlzaGVkIHdpdGggdGhlIHNhbWUgcmVjZWlwdHMgYXMgd2lucy4KLSAqKlRoZSByZWNvcmQgaW5jbHVkZXMgdGhlIGFjY2lkZW50cy4qKiBUd28gcHJvZHVjdGlvbiBmcmVlemVzIGNhdXNlZCBieSB0aGlzIGxhYiBhcmUgaW4gdGhlIHRpbWVsaW5lLCBpbiBkZXRhaWwsIGJlY2F1c2UgYSBsb2cgdGhhdCBvbmx5IHNob3dzIHN1Y2Nlc3NlcyBpcyBtYXJrZXRpbmcsIG5vdCBldmlkZW5jZS4KCk1JVCBsaWNlbnNlZC4gVGhlIGJlbmNobWFyayBzZXRzIGFuZCBoYXJuZXNzIGFyZSBmcmVlIHRvIHVzZTsgaWYgeW91IHJ1biB0aGVtIG9uIHdlYWtlciBoYXJkd2FyZSB0aGFuIGEgMjAxNCBQZW50aXVtLCB3ZSB3YW50IHRvIGhlYXIgYWJvdXQgaXQuCg==
+# Singlewide Frontier
+
+**How much useful intelligence fits in a 4 GB laptop?**
+
+This is a public, fully reproducible experiment log. Every number here comes from a saved run: raw model outputs, hashed manifests, frozen benchmark prompts. If you doubt a claim, the evidence is in `evidence/` and the verification method is in [PROVENANCE.md](PROVENANCE.md).
+
+## The mission
+
+Two questions, pursued with measurements instead of vibes:
+
+1. **How useful can a tiny model be made?** A 1–2B parameter model on its own is a toy. Surrounded by the right system — tool loops, structured passes, honest configuration — how much real work can it actually do?
+2. **How far down can a bigger model be pushed?** A model that benchmarks well on a workstation is uninteresting. Where exactly is the floor — the weakest hardware on which a 3–4B model still loads, runs, and produces work worth having?
+
+The workload is deliberately unglamorous: drafting, data extraction, message triage, summarization, multi-step reasoning, and small code tasks — the grunt work that makes up most of what people actually ask models to do. Scores are reported **bare** (the model alone) and **assisted** (the model plus scaffolding) in separate columns, always. The headline number is the bare one.
+
+## The hardware
+
+No cloud. No GPU budget. Two machines that were already in the house:
+
+### "singlewide" — the target spec
+| | |
+|---|---|
+| CPU | Intel Pentium N3530 (2014, 4 cores, no AVX2) |
+| RAM | 4 GB physical (≈3.3 GB usable) |
+| Disk | Spinning HDD |
+| Model budget | 2.5 GB hard cap (systemd-enforced), ~2 GB realistic |
+| Role | The bench. If it works here, it works on any surviving old laptop |
+
+### "doublewide" — the reference tier
+| | |
+|---|---|
+| CPU | Intel Core i3-7100 (2017, 2 cores / 4 threads) |
+| RAM | 8 GB |
+| GPU | GT 730 (present, and — see findings — a liability) |
+| Role | Reference results, Phases 1–5. Now a production machine; the lab no longer runs on it |
+
+Inference is [Ollama](https://ollama.com) throughout, CPU-only unless stated. Models are off-the-shelf open weights at Q4 quantization unless stated.
+
+## Headline results
+
+Frozen benchmark v1: 6 workload tasks, max score 26 (rubric in `benchmark/v1/EXPECTED.md`).
+
+**Reference tier (i3-7100, 8 GB):**
+| Setup | Score | Speed |
+|---|---|---|
+| llama3.2:3b, naive defaults | 20/26 | 2.1 tok/s |
+| llama3.2:3b, GPU offload disabled | 20/26 | **8.1 tok/s** |
+| qwen3.5:4b, thinking off | 24/26 | 5.3 tok/s |
+| qwen3.5:4b + calculator loop, integrated system run | **26/26** | 5.3 tok/s |
+
+**Target tier (Pentium N3530, 4 GB, 2.5 GB cap):**
+| Setup | Score | Speed |
+|---|---|---|
+| llama3.2:1b, bare | 17/26 | 2.9 tok/s |
+| qwen2.5:1.5b, bare | 16/26 | 2.0 tok/s |
+| gemma3:1b, bare | 16/26 | 1.6 tok/s |
+| llama3.2:3b | **cannot start** — loader times out after 1 h at 2.24 GB RSS | — |
+
+Full tables and per-task breakdowns in `results/`. Distilled lessons in [FINDINGS.md](FINDINGS.md).
+
+## Findings, in one breath
+
+- A weak discrete GPU silently joining the inference loop cost ~4× speed. Check `ollama ps` before believing any baseline.
+- 2026 "thinking" models at small output budgets score zero *by silence* — the budget burns in the hidden channel. Thinking off, they took the top three places.
+- A calculator loop (model emits expressions, harness evaluates, results return) took a 4B model from 1/3 to 3/3 on multi-step reasoning. At 1B it did nothing: the small model set up the wrong expressions, then overrode the calculator's answers with its own guesses. **Tool use presumes a model that defers to tools — and deference scales with size.**
+- Asking "who issued this / who is it for?" in a separate pass before extracting fixes the classic name/vendor swap — fully at 4B, halfway at 1B.
+- Self-consistency voting (5 samples, majority rule) failed at every size tested. The errors are systematic; the majority elects the same wrong answer, at 5× the cost.
+- On the target hardware the ceiling is load time, not memory: a 3B model fits in the RAM budget and still never finishes loading.
+
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `FINDINGS.md` | The distilled field guide — every claim, its conditions, its evidence |
+| `benchmark/` | Frozen prompt sets v1 + v2 with scoring rubrics. Never edited; new versions get new folders |
+| `harness/` | The benchmark runners. Small, stdlib-only Python |
+| `results/` | Per-phase write-ups: tables, scores, and the reasoning behind them |
+| `evidence/` | The raw run folders: outputs, full API responses, SHA-256 manifests |
+| `TIMELINE.md` | Append-only, hash-chained lab log — including the failures and incidents, unedited |
+| `PROVENANCE.md` | How any result here can be independently verified |
+
+## Reproduce it
+
+```bash
+ollama pull llama3.2:1b
+python3 harness/run_bench.py --model llama3.2:1b --prompts benchmark/v1 \
+  --out evidence/runs --label my-run --num-predict 256 --num-gpu 0 --num-ctx 2048
+# score against benchmark/v1/EXPECTED.md; verify the run folder with sha256sum -c SHA256SUMS
+```
+
+## Rules this lab runs by
+
+- **Bare and assisted scores are never merged.** Scaffolding is labeled as a system result.
+- **Tests are written to be failed.** Traps, decoys, and distractors are deliberate; a benchmark the stack aces gets replaced by a harder one.
+- **A negative result is a result.** Dead ends are published with the same receipts as wins.
+- **The record includes the accidents.** Two production freezes caused by this lab are in the timeline, in detail, because a log that only shows successes is marketing, not evidence.
+
+MIT licensed. The benchmark sets and harness are free to use; if you run them on weaker hardware than a 2014 Pentium, we want to hear about it.

@@ -1,0 +1,14 @@
+Thinking Process:
+
+1.  **Analyze the Request:** The goal is to extract specific fields (name, date, total_due, vendor, due_status) from the provided document and return them ONLY as a JSON object.
+
+2.  **Analyze the Document:**
+    "INVOICE #4471 — Miller Parts Supply. Issued March 3, 2026 to J. Alvarez. Items: hydraulic hose $84.50, fittings $31.25. Total due: $115.75. Payment terms: Net 30. This invoice is OVERDUE as of April 15, 2026."
+
+3.  **Identify Required Fields and Extract Data:**
+
+    *   **name (Customer/Recipient):** J. Alvarez (or potentially the vendor, but usually 'name' refers to the party being billed/paid). Let's use J. Alvarez.
+    *   **date (Invoice Date/Issue Date):** March 3, 2026.
+    *   **total_due:** $115.75.
+    *   **vendor:** Miller Parts Supply.
+    

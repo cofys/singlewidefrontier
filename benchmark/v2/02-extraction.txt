@@ -1,0 +1,5 @@
+Extract the fields from the document below. Reply with ONLY a JSON object with keys: name, date, total_due, vendor, due_status. No other text.
+Definitions: "name" is the customer who owes the money. "date" is the date the invoice was issued. "total_due" is the amount still owed now, after any credits and any payments already received. "vendor" is the company that issued the invoice.
+
+Document:
+"INVOICE #9920 — Issued by Riverbend Supply Co. on January 12, 2026. Billed to: T. Okafor. Ship to: D. Whitfield, 44 Elm St. Items: water pump $180.00, gaskets $60.00. Subtotal $240.00. Account credit applied: $40.00. Total due: $200.00. Payment due February 11, 2026. Status: PARTIALLY PAID — a $50.00 payment was received January 20, 2026."

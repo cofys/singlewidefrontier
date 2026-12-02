@@ -1,0 +1,8 @@
+Write a short advertisement blurb for a business with these facts:
+- Name: Hartwell Heating & Air
+- Town: Urbana, Ohio
+- Services: furnace repair, AC installation, duct cleaning
+- Price fact: furnace tune-up is $89
+- Hours fact: phones answered 7 AM to 7 PM, seven days a week
+- Offers 24-hour emergency service
+Rules: between 70 and 80 words (count them). Friendly, plain-spoken tone. Never use the word "guaranteed". Mention every fact above. Output only the blurb.

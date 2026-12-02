@@ -1,0 +1,22 @@
+{
+  "run_id": "20261201T050929Z-p3-gemma4_e2b-calc",
+  "model": "gemma4:e2b",
+  "experiment": "calc",
+  "started_utc": "2026-12-01T05:09:29.470022+00:00",
+  "options": {
+    "temperature": 0.0,
+    "num_predict": 256,
+    "num_ctx": 4096,
+    "num_gpu": 0
+  },
+  "harness_sha256": "c8e27737546dec82092cd84b6ed5057e246f4988d8e2bcd7be60457bfbd8afd2",
+  "prompt_sha256": "24c61bd8e83cee258d18d3be04c41145565474222286ac8beede860c0566a14a",
+  "calc_expressions": {
+    "6 * 40": 240,
+    "6 * 10": 60,
+    "40 + (5 * 10)": 90,
+    "40 + 50": 90,
+    "900 / 15": 60.0
+  },
+  "finished_utc": "2026-12-01T05:10:04.935600+00:00"
+}

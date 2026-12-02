@@ -1,0 +1,1 @@
+{"name": "T. Okafor", "date": "January 12, 2026", "total_due": 200, "vendor": "Riverbend Supply Co.", "due_status": "PARTIALLY PAID"}

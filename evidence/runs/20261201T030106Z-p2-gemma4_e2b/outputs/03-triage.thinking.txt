@@ -1,0 +1,18 @@
+Thinking Process:
+
+1.  **Analyze the Request:** The goal is to classify four given messages into exactly one of these categories: BILLING, BUG, PRAISE, or OTHER. The output format must be strictly "1: CATEGORY" per message, with no other text.
+
+2.  **Analyze Message 1:** "Your app charged my card twice this month and I want a refund."
+    *   *Keywords:* charged, twice, refund.
+    *   *Classification:* This relates to financial transactions and billing errors.
+    *   *Category:* BILLING.
+
+3.  **Analyze Message 2:** "The new dashboard is genuinely great, loads way faster now."
+    *   *Keywords:* genuinely great, loads way faster.
+    *   *Classification:* This is positive feedback/compliment about the product.
+    *   *Category:* PRAISE.
+
+4.  **Analyze Message 3:** "Since the update, the export button does nothing when I click it."
+    *   *Keywords:* update, export button, does nothing.
+    *   *Classification:* This describes a functional failure or error in the software.
+    *   *Category:* BUG

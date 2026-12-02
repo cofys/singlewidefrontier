@@ -1,0 +1,4 @@
+Summarize the passage in exactly two sentences. Include the approved budget figure, the percentage change, the road mileage covered, and the vote count. Do not include figures from rejected proposals or from other towns.
+
+Passage:
+"The village of Mechanicsburg (population 1,700, 38 road miles) considered two winter maintenance proposals on Tuesday. The first, from Councilor Webb, proposed $150,000 — a 2.0% increase — and was rejected 6-1. The council then approved Chief Alvarez's plan: a winter road budget of $196,500, a 5.1% increase over last year's $187,000, covering 44 miles of village roads, by a vote of 5-2. Neighboring North Lewisburg, by comparison, approved $88,000 for its 19 miles last month. The approved plan adds a part-time driver after two call-offs left routes uncovered in January."

@@ -1,0 +1,10 @@
+```python
+def median_of_three(a, b, c):
+    a, b, c = sorted([a, b, c])
+    if a > b > c:
+        return b
+    elif a > c > b:
+        return c
+    else:
+        return a
+```

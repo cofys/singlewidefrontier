@@ -1,0 +1,19 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Function name: `median_of_three`
+    *   Parameters: `a`, `b`, `c` (three numbers)
+    *   Return value: The median of these three numbers.
+    *   Constraint 1: Code only, no explanation.
+    *   Constraint 2: Do not use `sorted()`.
+
+2.  **Determine the Logic:**
+    *   To find the median of three numbers without sorting, I need to compare them.
+    *   The median is the middle value when sorted.
+    *   Logic options:
+        *   If `a` is the largest or smallest, it's not the median.
+        *   Common approach: Compare pairs.
+        *   Example: `max(a, b, c)` is the largest. `min(a, b, c)` is the smallest. The remaining one is the median.
+        *   Alternative: Use conditional statements to check which value is in the middle.
+    *   Let's use the min/max approach as it's concise and avoids explicit sorting logic.
+    *   Median = `max(a, b, c

@@ -1,0 +1,12 @@
+1.  **Analyze the Request:** Summarize the provided text in exactly two sentences, keeping every number exact.
+
+2.  **Analyze the Text (Identify Key Information & Numbers):**
+    *   "The town council met on Tuesday with 14 residents attending." (Number: 14)
+    *   "The main item was the winter road budget."
+    *   "Last year the town spent $212,400 on snow removal across 61 miles of road." (Numbers: $212,400, 61)
+    *   "The council approved $228,000 for this year, a 7.3 percent increase, after a 5-2 vote." (Numbers: $228,000, 7.3 percent, 5-2)
+    *   "The extra money covers a second salt truck, which the road crew chief said was needed because the current truck broke down three times last winter." (Number: three)
+
+3.  **Draft Sentence 1 (Focus on the meeting and the budget decision):** Needs to incorporate attendance and the main action.
+
+4.  

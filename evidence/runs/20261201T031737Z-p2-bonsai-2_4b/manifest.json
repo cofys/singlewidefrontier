@@ -1,0 +1,135 @@
+{
+  "run_id": "20261201T031737Z-p2-bonsai-2_4b",
+  "started_utc": "2026-12-01T03:17:37.469413+00:00",
+  "model": "bonsai-2:4b",
+  "label": "p2-bonsai-2_4b",
+  "options": {
+    "num_thread": null,
+    "num_gpu": 0,
+    "use_mlock": false,
+    "think": null,
+    "num_ctx": 2048,
+    "num_predict": 256,
+    "temperature": 0.0,
+    "repeat": 1
+  },
+  "prompt_set_dir": "prompts/v1",
+  "prompt_sha256": {
+    "01-blurb.txt": "9845ad1ade1678f9cc5d1c39e13fd240accc032bbb358f63b42db108819a107f",
+    "02-extraction.txt": "26b5dcfca3dd8fc7668982b0a1e7b2f043c29060c689cded594ba3ecd69486bf",
+    "03-triage.txt": "491464138e17ffb5f0674580605bd54e5b51e86f3ec7fcb771bd1d5137ff0fd8",
+    "04-summary.txt": "806098900fc3dc560369f25146e79cf3c778a6430bd9044f24183d83511a5ff5",
+    "05-reasoning.txt": "24c61bd8e83cee258d18d3be04c41145565474222286ac8beede860c0566a14a",
+    "06-code.txt": "562c692fae17c3be912887791c73a7d3b00213e73f10b9bb3b8d48b32fc7fdb0"
+  },
+  "harness_sha256": "417362f112bd9a44d3f349456be570f6706b9e675ea39d647575c0bb8dc85763",
+  "system_before": {
+    "hostname": "doublewide",
+    "uname": {
+      "system": "Linux",
+      "node": "doublewide",
+      "release": "7.0.0-44-generic",
+      "version": "#44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026",
+      "machine": "x86_64",
+      "processor": ""
+    },
+    "cpu_model": "Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz",
+    "governor": "powersave",
+    "cpu_cur_freq_khz": "1999998",
+    "cpu_max_freq_khz": "3900000",
+    "loadavg": "0.39 0.65 0.87 1/431 289469",
+    "meminfo": "MemTotal:        7512096 kB\nMemAvailable:    3519992 kB\nSwapTotal:       4194300 kB\nSwapFree:        2331604 kB",
+    "ollama_version": "ollama version is 0.40.19",
+    "ollama_list": "NAME                ID              SIZE      MODIFIED          \nbonsai-2:4b         93edd652c932    1.6 GB    1 second ago         \nphi4-mini:latest    78fad5d182a7    2.5 GB    6 minutes ago        \ngemma4:e2b          b37049369adf    4.6 GB    16 minutes ago       \ngemma4:e4b          dc35e8d9c606    6.6 GB    37 minutes ago       \nqwen3.5:2b          0689d44085e0    2.7 GB    About an hour ago    \nqwen3.5:4b          d8b0f5e9760c    3.3 GB    About an hour ago    \nllama3.2:3b         a80c4f17acd5    2.0 GB    45 hours ago",
+    "disk_free": "/dev/mapper/ubuntu--vg-ubuntu--lv   98G   50G   44G  54% /"
+  },
+  "results": [
+    {
+      "prompt": "01-blurb.txt",
+      "repeat": 1,
+      "wall_s": 53.638,
+      "eval_count": 256,
+      "gen_tok_s": 6.304,
+      "prompt_eval_count": 75,
+      "prompt_tok_s": 9.79,
+      "total_duration_s": 53.625,
+      "load_duration_s": 5.35
+    },
+    {
+      "prompt": "02-extraction.txt",
+      "repeat": 1,
+      "wall_s": 54.12,
+      "eval_count": 256,
+      "gen_tok_s": 6.275,
+      "prompt_eval_count": 133,
+      "prompt_tok_s": 10.009,
+      "total_duration_s": 54.118,
+      "load_duration_s": 0.001
+    },
+    {
+      "prompt": "03-triage.txt",
+      "repeat": 1,
+      "wall_s": 52.167,
+      "eval_count": 256,
+      "gen_tok_s": 6.28,
+      "prompt_eval_count": 114,
+      "prompt_tok_s": 10.03,
+      "total_duration_s": 52.165,
+      "load_duration_s": 0.001
+    },
+    {
+      "prompt": "04-summary.txt",
+      "repeat": 1,
+      "wall_s": 54.295,
+      "eval_count": 256,
+      "gen_tok_s": 6.298,
+      "prompt_eval_count": 135,
+      "prompt_tok_s": 9.92,
+      "total_duration_s": 54.292,
+      "load_duration_s": 0.001
+    },
+    {
+      "prompt": "05-reasoning.txt",
+      "repeat": 1,
+      "wall_s": 55.622,
+      "eval_count": 256,
+      "gen_tok_s": 6.269,
+      "prompt_eval_count": 148,
+      "prompt_tok_s": 10.032,
+      "total_duration_s": 55.62,
+      "load_duration_s": 0.001
+    },
+    {
+      "prompt": "06-code.txt",
+      "repeat": 1,
+      "wall_s": 44.76,
+      "eval_count": 256,
+      "gen_tok_s": 6.338,
+      "prompt_eval_count": 43,
+      "prompt_tok_s": 9.923,
+      "total_duration_s": 44.757,
+      "load_duration_s": 0.001
+    }
+  ],
+  "finished_utc": "2026-12-01T03:22:53.142737+00:00",
+  "system_after": {
+    "hostname": "doublewide",
+    "uname": {
+      "system": "Linux",
+      "node": "doublewide",
+      "release": "7.0.0-44-generic",
+      "version": "#44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026",
+      "machine": "x86_64",
+      "processor": ""
+    },
+    "cpu_model": "Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz",
+    "governor": "powersave",
+    "cpu_cur_freq_khz": "3900335",
+    "cpu_max_freq_khz": "3900000",
+    "loadavg": "2.01 1.58 1.23 2/427 289905",
+    "meminfo": "MemTotal:        7512096 kB\nMemAvailable:    4020352 kB\nSwapTotal:       4194300 kB\nSwapFree:        2323484 kB",
+    "ollama_version": "ollama version is 0.40.19",
+    "ollama_list": "NAME                ID              SIZE      MODIFIED          \nbonsai-2:4b         93edd652c932    1.6 GB    5 minutes ago        \nphi4-mini:latest    78fad5d182a7    2.5 GB    11 minutes ago       \ngemma4:e2b          b37049369adf    4.6 GB    21 minutes ago       \ngemma4:e4b          dc35e8d9c606    6.6 GB    43 minutes ago       \nqwen3.5:2b          0689d44085e0    2.7 GB    About an hour ago    \nqwen3.5:4b          d8b0f5e9760c    3.3 GB    About an hour ago    \nllama3.2:3b         a80c4f17acd5    2.0 GB    45 hours ago",
+    "disk_free": "/dev/mapper/ubuntu--vg-ubuntu--lv   98G   50G   44G  54% /"
+  }
+}

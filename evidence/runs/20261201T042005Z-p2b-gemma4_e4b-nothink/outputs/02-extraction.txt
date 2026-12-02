@@ -1,0 +1,9 @@
+```json
+{
+  "name": "J. Alvarez",
+  "date": "March 3, 2026",
+  "total_due": "$115.75",
+  "vendor": "Miller Parts Supply",
+  "due_status": "OVERDUE"
+}
+```

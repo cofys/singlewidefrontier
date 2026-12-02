@@ -1,0 +1,20 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Classify each message into exactly one category: BILLING, BUG, PRAISE, or OTHER.
+    *   Format: Reply with one line per message in the form "1: CATEGORY", "2: CATEGORY", etc.
+    *   Constraint: No other text.
+
+2.  **Analyze Message 1:** "Your app charged my card twice this month and I want a refund."
+    *   Content: Complaint about financial transaction, refund request.
+    *   Category: BILLING (related to charges/refunds).
+    *   Format: 1: BILLING
+
+3.  **Analyze Message 2:** "The new dashboard is genuinely great, loads way faster now."
+    *   Content: Positive feedback about performance and features.
+    *   Category: PRAISE.
+    *   Format: 2: PRAISE
+
+4.  **Analyze Message 3:** "Since the update, the export button does nothing when I click it."
+    *   Content: Description of a broken feature after an update.
+    *   Category: BUG (functionality not working).

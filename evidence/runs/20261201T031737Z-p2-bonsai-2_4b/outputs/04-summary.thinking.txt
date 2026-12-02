@@ -1,0 +1,13 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Summarize the provided text.
+    *   Constraint 1: Exactly two sentences.
+    *   Constraint 2: Keep every number exact (e.g., $212,400, 61, 7.3, 5-2, etc.).
+
+2.  **Analyze the Source Text:**
+    *   Sentence 1: "The town council met on Tuesday with 14 residents attending." (Numbers: 14)
+    *   Sentence 2: "The main item was the winter road budget." (No numbers)
+    *   Sentence 3: "Last year the town spent $212,400 on snow removal across 61 miles of road." (Numbers: $212,400, 61)
+    *   Sentence 4: "The council approved $228,000 for this year, a 7.3 percent increase, after a 5-2 vote." (Numbers: $228,000, 7.3, 5-2)
+    *

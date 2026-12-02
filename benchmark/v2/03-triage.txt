@@ -1,0 +1,10 @@
+Classify each customer message into exactly one category: BILLING, PRAISE, BUG, or OTHER.
+Rule: if a message mentions a charge, a price, or a payment, classify it as BILLING even if it also reports a problem.
+Reply with only the numbered categories, one per line, like "1: BILLING".
+
+1. "Love the new dashboard, but I was charged twice for March and neither charge shows in my history."
+2. "Great, just great — the app crashed again right in the middle of my report. Wonderful work, truly."
+3. "Do you offer gift cards? Asking for my brother."
+4. "The export button produces a file that won't open in Excel."
+5. "Five stars. The support tech stayed on the phone with me for an hour and fixed everything."
+6. "Why did my subscription price go from $10 to $14 without any warning?"

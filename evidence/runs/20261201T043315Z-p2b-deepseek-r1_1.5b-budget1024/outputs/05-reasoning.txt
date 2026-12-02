@@ -1,0 +1,45 @@
+### 1. Total Time Calculation
+
+**Problem:**  
+A plow route takes 40 minutes. A driver does 6 routes, with a 10-minute break between routes (not after the last one). How many minutes total?
+
+**Solution:**  
+- **Time per route:** 40 minutes  
+- **Number of routes:** 6  
+- **Breaks between routes:** 5 breaks (since there's no break after the last route)  
+- **Total time:**  
+  \[
+  (6 \text{ routes} \times 40 \text{ minutes}) + (5 \text{ breaks} \times 10 \text{ minutes}) = 240 \text{ minutes} + 50 \text{ minutes} = 290 \text{ minutes}
+  \]
+
+**Answer:**  
+\boxed{290}
+
+---
+
+### 2. Relationship Between Blorps, Razzies, and Lazzies
+
+**Problem:**  
+If all Blorps are Razzies and all Razzies are Lazzies, are all Blorps definitely Lazzies? Yes or no.
+
+**Solution:**  
+- If all Blorps are Razzies, and all Razzies are Lazzies, then all Blorps are Lazzies.  
+- **Answer:**  
+\boxed{\text{Yes}}
+
+---
+
+### 3. Time to Empty the Tank
+
+**Problem:**  
+A tank holds 900 liters. It drains at 15 liters per minute but refills at 9 liters per minute at the same time. Starting full, how many minutes until it is empty?
+
+**Solution:**  
+- **Net drainage rate:** \(15 \text{ liters/min} - 9 \text{ liters/min} = 6 \text{ liters/min}\)  
+- **Time to empty:**  
+  \[
+  \frac{900 \text{ liters}}{6 \text{ liters/min}} = 150 \text{ minutes}
+  \]
+
+**Answer:**  
+\boxed{150}

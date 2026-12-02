@@ -1,0 +1,12 @@
+```python
+def median_of_three(a, b, c):
+    """
+    Returns the median of three numbers.
+    """
+    if a <= b and b <= c:
+        return a
+    elif c <= b and c <= a:
+        return c
+    else:
+        return b
+```

@@ -1,0 +1,135 @@
+{
+  "run_id": "20261201T071740Z-pb1-qwen2.5_1.5b",
+  "started_utc": "2026-12-01T07:17:40.138979+00:00",
+  "model": "qwen2.5:1.5b",
+  "label": "pb1-qwen2.5_1.5b",
+  "options": {
+    "num_thread": null,
+    "num_gpu": 0,
+    "use_mlock": false,
+    "think": null,
+    "num_ctx": 2048,
+    "num_predict": 256,
+    "temperature": 0.0,
+    "repeat": 1
+  },
+  "prompt_set_dir": "prompts/v1",
+  "prompt_sha256": {
+    "01-blurb.txt": "9845ad1ade1678f9cc5d1c39e13fd240accc032bbb358f63b42db108819a107f",
+    "02-extraction.txt": "26b5dcfca3dd8fc7668982b0a1e7b2f043c29060c689cded594ba3ecd69486bf",
+    "03-triage.txt": "491464138e17ffb5f0674580605bd54e5b51e86f3ec7fcb771bd1d5137ff0fd8",
+    "04-summary.txt": "806098900fc3dc560369f25146e79cf3c778a6430bd9044f24183d83511a5ff5",
+    "05-reasoning.txt": "24c61bd8e83cee258d18d3be04c41145565474222286ac8beede860c0566a14a",
+    "06-code.txt": "562c692fae17c3be912887791c73a7d3b00213e73f10b9bb3b8d48b32fc7fdb0"
+  },
+  "harness_sha256": "417362f112bd9a44d3f349456be570f6706b9e675ea39d647575c0bb8dc85763",
+  "system_before": {
+    "hostname": "botnest",
+    "uname": {
+      "system": "Linux",
+      "node": "botnest",
+      "release": "7.0.0-38-generic",
+      "version": "#38-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep  4 09:10:14 UTC 2026",
+      "machine": "x86_64",
+      "processor": ""
+    },
+    "cpu_model": "Intel(R) Pentium(R) CPU  N3530  @ 2.16GHz",
+    "governor": "schedutil",
+    "cpu_cur_freq_khz": "2250000",
+    "cpu_max_freq_khz": "2582300",
+    "loadavg": "3.01 3.08 1.82 1/1044 459574",
+    "meminfo": "MemTotal:        3363724 kB\nMemAvailable:    2058184 kB\nSwapTotal:       9763260 kB\nSwapFree:        7568348 kB",
+    "ollama_version": "ollama version is 0.40.19",
+    "ollama_list": "NAME            ID              SIZE      MODIFIED               \nqwen2.5:1.5b    65ec06548149    986 MB    Less than a second ago    \nllama3.2:1b     baf6a787fdff    1.3 GB    5 minutes ago",
+    "disk_free": "/dev/mapper/ubuntu--vg-ubuntu--lv  915G   62G  815G   8% /"
+  },
+  "results": [
+    {
+      "prompt": "01-blurb.txt",
+      "repeat": 1,
+      "wall_s": 63.492,
+      "eval_count": 43,
+      "gen_tok_s": 2.014,
+      "prompt_eval_count": 94,
+      "prompt_tok_s": 2.736,
+      "total_duration_s": 63.386,
+      "load_duration_s": 7.592
+    },
+    {
+      "prompt": "02-extraction.txt",
+      "repeat": 1,
+      "wall_s": 76.745,
+      "eval_count": 59,
+      "gen_tok_s": 1.922,
+      "prompt_eval_count": 150,
+      "prompt_tok_s": 3.26,
+      "total_duration_s": 76.738,
+      "load_duration_s": 0.004
+    },
+    {
+      "prompt": "03-triage.txt",
+      "repeat": 1,
+      "wall_s": 47.261,
+      "eval_count": 18,
+      "gen_tok_s": 2.051,
+      "prompt_eval_count": 129,
+      "prompt_tok_s": 3.357,
+      "total_duration_s": 47.253,
+      "load_duration_s": 0.003
+    },
+    {
+      "prompt": "04-summary.txt",
+      "repeat": 1,
+      "wall_s": 91.927,
+      "eval_count": 86,
+      "gen_tok_s": 1.918,
+      "prompt_eval_count": 153,
+      "prompt_tok_s": 3.251,
+      "total_duration_s": 91.921,
+      "load_duration_s": 0.003
+    },
+    {
+      "prompt": "05-reasoning.txt",
+      "repeat": 1,
+      "wall_s": 56.883,
+      "eval_count": 12,
+      "gen_tok_s": 2.101,
+      "prompt_eval_count": 164,
+      "prompt_tok_s": 3.208,
+      "total_duration_s": 56.877,
+      "load_duration_s": 0.003
+    },
+    {
+      "prompt": "06-code.txt",
+      "repeat": 1,
+      "wall_s": 27.698,
+      "eval_count": 28,
+      "gen_tok_s": 2.045,
+      "prompt_eval_count": 62,
+      "prompt_tok_s": 4.436,
+      "total_duration_s": 27.693,
+      "load_duration_s": 0.003
+    }
+  ],
+  "finished_utc": "2026-12-01T07:23:44.704273+00:00",
+  "system_after": {
+    "hostname": "botnest",
+    "uname": {
+      "system": "Linux",
+      "node": "botnest",
+      "release": "7.0.0-38-generic",
+      "version": "#38-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep  4 09:10:14 UTC 2026",
+      "machine": "x86_64",
+      "processor": ""
+    },
+    "cpu_model": "Intel(R) Pentium(R) CPU  N3530  @ 2.16GHz",
+    "governor": "schedutil",
+    "cpu_cur_freq_khz": "2583364",
+    "cpu_max_freq_khz": "2582300",
+    "loadavg": "4.48 3.56 2.36 4/1054 460082",
+    "meminfo": "MemTotal:        3363724 kB\nMemAvailable:    1004712 kB\nSwapTotal:       9763260 kB\nSwapFree:        7569260 kB",
+    "ollama_version": "ollama version is 0.40.19",
+    "ollama_list": "NAME            ID              SIZE      MODIFIED       \nqwen2.5:1.5b    65ec06548149    986 MB    6 minutes ago     \nllama3.2:1b     baf6a787fdff    1.3 GB    11 minutes ago",
+    "disk_free": "/dev/mapper/ubuntu--vg-ubuntu--lv  915G   62G  815G   8% /"
+  }
+}

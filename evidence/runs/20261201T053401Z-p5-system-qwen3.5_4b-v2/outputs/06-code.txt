@@ -1,0 +1,26 @@
+```python
+def second_largest(numbers):
+    if len(numbers) < 2:
+        return None
+    
+    # Use a set to find distinct values
+    distinct_numbers = set(numbers)
+    
+    # If there's only one distinct value, no second largest exists
+    if len(distinct_numbers) < 2:
+        return None
+    
+    # Find the maximum
+    max_val = -float('inf')
+    for num in distinct_numbers:
+        if num > max_val:
+            max_val = num
+    
+    # Find the second largest by checking all values except the maximum
+    second_max = None
+    for num in distinct_numbers:
+        if num != max_val and (second_max is None or num > second_max):
+            second_max = num
+            
+    return second_max
+```

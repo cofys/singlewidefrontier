@@ -1,0 +1,15 @@
+{
+  "run_id": "20261201T052901Z-p4-ministral-3_3b-twopass",
+  "model": "ministral-3:3b",
+  "experiment": "twopass",
+  "started_utc": "2026-12-01T05:29:01.475738+00:00",
+  "options": {
+    "temperature": 0.0,
+    "num_predict": 256,
+    "num_ctx": 4096,
+    "num_gpu": 0
+  },
+  "harness_sha256": "803d2d280b961279abcb6bb3c2c3761f012e487f0904f640447fa697180ca4a3",
+  "prompt_sha256": "26b5dcfca3dd8fc7668982b0a1e7b2f043c29060c689cded594ba3ecd69486bf",
+  "finished_utc": "2026-12-01T05:31:24.211660+00:00"
+}

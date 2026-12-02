@@ -1,0 +1,9 @@
+### 1. Total Time Calculation
+
+**Problem:**  
+A plow route takes 40 minutes. A driver does 6 routes, with a 10-minute break between routes (not after the last one). How many minutes total?
+
+**Solution:**  
+- **Time per route:** 40 minutes  
+- **Number of routes:** 6  
+- **Breaks between routes:** 5 breaks (since there's no break after the last route)

@@ -1,0 +1,13 @@
+Thinking Process:
+
+1.  **Analyze the Request:**
+    *   Task: Extract fields from the provided document.
+    *   Output Format: ONLY a JSON object.
+    *   Required Keys: `name`, `date`, `total_due`, `vendor`, `due_status`.
+    *   Constraint: No other text (no markdown, no explanations, just the JSON).
+
+2.  **Analyze the Document:**
+    *   Text: `"INVOICE #4471 — Miller Parts Supply. Issued March 3, 2026 to J. Alvarez. Items: hydraulic hose $84.50, fittings $31.25. Total due: $115.75. Payment terms: Net 30. This invoice is OVERDUE as of April 15, 2026."`
+    *   Field Extraction:
+        *   `vendor`: "Miller Parts Supply" (Found in "INVOICE #4471 — Miller Parts Supply.")
+        *   `name`: "J. Alvarez" (Found in "to J. Alvarez.") - Note: Usually "name" refers to the recipient or customer name here

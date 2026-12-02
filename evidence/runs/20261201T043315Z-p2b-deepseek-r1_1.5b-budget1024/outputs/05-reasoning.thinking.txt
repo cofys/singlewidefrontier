@@ -1,0 +1,5 @@
+1. The plow takes 40 minutes per route. The driver does 6 routes with a 10-minute break between each. So, the total time is (6 routes * 40 minutes) + (5 breaks * 10 minutes) = 240 + 50 = 290 minutes.
+
+2. If all Blorps are Razzies and all Razzies are Lazzies, then all Blorps are Lazzies. So, the answer is yes.
+
+3. The tank's net drainage rate is 15 - 9 = 6 liters per minute. Starting with 900 liters, it will take 900 / 6 = 150 minutes to empty.

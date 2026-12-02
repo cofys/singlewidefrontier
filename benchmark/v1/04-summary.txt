@@ -1,0 +1,3 @@
+Summarize the text below in exactly two sentences. Keep every number exact.
+
+Text: "The town council met on Tuesday with 14 residents attending. The main item was the winter road budget. Last year the town spent $212,400 on snow removal across 61 miles of road. The council approved $228,000 for this year, a 7.3 percent increase, after a 5-2 vote. The extra money covers a second salt truck, which the road crew chief said was needed because the current truck broke down three times last winter."

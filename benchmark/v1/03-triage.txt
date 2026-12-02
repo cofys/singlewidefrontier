@@ -1,0 +1,6 @@
+Classify each message below into exactly one category: BILLING, BUG, PRAISE, or OTHER. Reply with one line per message in the form "1: CATEGORY". No other text.
+
+1. "Your app charged my card twice this month and I want a refund."
+2. "The new dashboard is genuinely great, loads way faster now."
+3. "Since the update, the export button does nothing when I click it."
+4. "What are your office hours on Saturdays?"

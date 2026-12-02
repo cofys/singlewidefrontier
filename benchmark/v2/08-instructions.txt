@@ -1,0 +1,5 @@
+Reply with exactly three lines and nothing else.
+Line 1 must start with the word "Snow" and mention a price of $60.
+Line 2 must start with the word "We" and mention driveways.
+Line 3 must start with the word "Call" and mention a phone.
+No introduction, no closing, no extra lines.

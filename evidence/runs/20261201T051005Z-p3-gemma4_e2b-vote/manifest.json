@@ -1,0 +1,43 @@
+{
+  "run_id": "20261201T051005Z-p3-gemma4_e2b-vote",
+  "model": "gemma4:e2b",
+  "experiment": "vote",
+  "started_utc": "2026-12-01T05:10:05.013189+00:00",
+  "options": {
+    "temperature": 0.8,
+    "num_predict": 256,
+    "num_ctx": 4096,
+    "num_gpu": 0
+  },
+  "harness_sha256": "c8e27737546dec82092cd84b6ed5057e246f4988d8e2bcd7be60457bfbd8afd2",
+  "prompt_sha256": "24c61bd8e83cee258d18d3be04c41145565474222286ac8beede860c0566a14a",
+  "samples": 5,
+  "ballots": [
+    [
+      "250 minutes",
+      "Yes",
+      "12 minutes"
+    ],
+    [
+      "230",
+      "Yes",
+      "24"
+    ],
+    [
+      "240",
+      "Yes",
+      "12"
+    ],
+    [
+      "250",
+      "Yes",
+      "12"
+    ],
+    [
+      "250",
+      "Yes",
+      "12 minutes"
+    ]
+  ],
+  "finished_utc": "2026-12-01T05:10:16.281654+00:00"
+}

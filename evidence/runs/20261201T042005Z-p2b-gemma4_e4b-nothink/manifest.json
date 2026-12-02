@@ -1,0 +1,135 @@
+{
+  "run_id": "20261201T042005Z-p2b-gemma4_e4b-nothink",
+  "started_utc": "2026-12-01T04:20:05.995871+00:00",
+  "model": "gemma4:e4b",
+  "label": "p2b-gemma4_e4b-nothink",
+  "options": {
+    "num_thread": null,
+    "num_gpu": 0,
+    "use_mlock": false,
+    "think": "false",
+    "num_ctx": 2048,
+    "num_predict": 256,
+    "temperature": 0.0,
+    "repeat": 1
+  },
+  "prompt_set_dir": "prompts/v1",
+  "prompt_sha256": {
+    "01-blurb.txt": "9845ad1ade1678f9cc5d1c39e13fd240accc032bbb358f63b42db108819a107f",
+    "02-extraction.txt": "26b5dcfca3dd8fc7668982b0a1e7b2f043c29060c689cded594ba3ecd69486bf",
+    "03-triage.txt": "491464138e17ffb5f0674580605bd54e5b51e86f3ec7fcb771bd1d5137ff0fd8",
+    "04-summary.txt": "806098900fc3dc560369f25146e79cf3c778a6430bd9044f24183d83511a5ff5",
+    "05-reasoning.txt": "24c61bd8e83cee258d18d3be04c41145565474222286ac8beede860c0566a14a",
+    "06-code.txt": "562c692fae17c3be912887791c73a7d3b00213e73f10b9bb3b8d48b32fc7fdb0"
+  },
+  "harness_sha256": "417362f112bd9a44d3f349456be570f6706b9e675ea39d647575c0bb8dc85763",
+  "system_before": {
+    "hostname": "doublewide",
+    "uname": {
+      "system": "Linux",
+      "node": "doublewide",
+      "release": "7.0.0-44-generic",
+      "version": "#44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026",
+      "machine": "x86_64",
+      "processor": ""
+    },
+    "cpu_model": "Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz",
+    "governor": "powersave",
+    "cpu_cur_freq_khz": "1399983",
+    "cpu_max_freq_khz": "3900000",
+    "loadavg": "65.91 69.90 56.81 1/419 293209",
+    "meminfo": "MemTotal:        7512096 kB\nMemAvailable:    6384616 kB\nSwapTotal:       4194300 kB\nSwapFree:        2324864 kB",
+    "ollama_version": "<error: Command 'ollama --version 2>/dev/null' timed out after 15 seconds>",
+    "ollama_list": "<error: Command 'ollama list 2>/dev/null' timed out after 15 seconds>",
+    "disk_free": "/dev/mapper/ubuntu--vg-ubuntu--lv   98G   56G   38G  60% /"
+  },
+  "results": [
+    {
+      "prompt": "01-blurb.txt",
+      "repeat": 1,
+      "wall_s": 300.596,
+      "eval_count": 79,
+      "gen_tok_s": 4.365,
+      "prompt_eval_count": 73,
+      "prompt_tok_s": 29.967,
+      "total_duration_s": 264.35,
+      "load_duration_s": 227.39
+    },
+    {
+      "prompt": "02-extraction.txt",
+      "repeat": 1,
+      "wall_s": 23.116,
+      "eval_count": 72,
+      "gen_tok_s": 9.792,
+      "prompt_eval_count": 134,
+      "prompt_tok_s": 32.669,
+      "total_duration_s": 21.687,
+      "load_duration_s": 0.163
+    },
+    {
+      "prompt": "03-triage.txt",
+      "repeat": 1,
+      "wall_s": 14.128,
+      "eval_count": 18,
+      "gen_tok_s": 8.99,
+      "prompt_eval_count": 113,
+      "prompt_tok_s": 32.381,
+      "total_duration_s": 14.02,
+      "load_duration_s": 0.027
+    },
+    {
+      "prompt": "04-summary.txt",
+      "repeat": 1,
+      "wall_s": 22.769,
+      "eval_count": 78,
+      "gen_tok_s": 7.14,
+      "prompt_eval_count": 133,
+      "prompt_tok_s": 33.469,
+      "total_duration_s": 22.015,
+      "load_duration_s": 0.028
+    },
+    {
+      "prompt": "05-reasoning.txt",
+      "repeat": 1,
+      "wall_s": 10.316,
+      "eval_count": 17,
+      "gen_tok_s": 7.184,
+      "prompt_eval_count": 146,
+      "prompt_tok_s": 34.195,
+      "total_duration_s": 10.298,
+      "load_duration_s": 0.056
+    },
+    {
+      "prompt": "06-code.txt",
+      "repeat": 1,
+      "wall_s": 12.411,
+      "eval_count": 79,
+      "gen_tok_s": 8.443,
+      "prompt_eval_count": 45,
+      "prompt_tok_s": 28.906,
+      "total_duration_s": 11.917,
+      "load_duration_s": 0.016
+    }
+  ],
+  "finished_utc": "2026-12-01T04:27:01.084984+00:00",
+  "system_after": {
+    "hostname": "doublewide",
+    "uname": {
+      "system": "Linux",
+      "node": "doublewide",
+      "release": "7.0.0-44-generic",
+      "version": "#44-Ubuntu SMP PREEMPT_DYNAMIC Fri Nov  6 02:38:04 UTC 2026",
+      "machine": "x86_64",
+      "processor": ""
+    },
+    "cpu_model": "Intel(R) Core(TM) i3-7100 CPU @ 3.90GHz",
+    "governor": "powersave",
+    "cpu_cur_freq_khz": "1599731",
+    "cpu_max_freq_khz": "3900000",
+    "loadavg": "3.10 20.42 37.84 1/411 294755",
+    "meminfo": "MemTotal:        7512096 kB\nMemAvailable:     679616 kB\nSwapTotal:       4194300 kB\nSwapFree:        1225528 kB",
+    "ollama_version": "ollama version is 0.40.19",
+    "ollama_list": "NAME                ID              SIZE      MODIFIED          \nqwen2.5-coder:3b    f72c60cabf62    1.9 GB    41 minutes ago       \ndeepseek-r1:1.5b    e0979632db5a    1.1 GB    48 minutes ago       \nministral-3:3b      f04aa1c738f6    3.0 GB    54 minutes ago       \nbonsai-2:4b         93edd652c932    1.6 GB    About an hour ago    \nphi4-mini:latest    78fad5d182a7    2.5 GB    About an hour ago    \ngemma4:e2b          b37049369adf    4.6 GB    About an hour ago    \ngemma4:e4b          dc35e8d9c606    6.6 GB    2 hours ago          \nqwen3.5:2b          0689d44085e0    2.7 GB    2 hours ago          \nqwen3.5:4b          d8b0f5e9760c    3.3 GB    2 hours ago          \nllama3.2:3b         a80c4f17acd5    2.0 GB    46 hours ago",
+    "disk_free": "/dev/mapper/ubuntu--vg-ubuntu--lv   98G   56G   38G  60% /"
+  }
+}

@@ -1,0 +1,46 @@
+Okay, I need to write a Python function called median_of_three that takes three numbers a, b, c and returns their median. The median is the middle number when they are sorted in order. Also, I can't use the sorted() function, so I have to find another way to determine the median.
+
+Hmm, let's think about how to find the median without using sorted. One approach is to compare the three numbers and find the smallest and largest, then pick the middle one. Alternatively, I can use some mathematical operations or conditions to determine which number is the median.
+
+Wait, another idea: the median is the number that is neither the smallest nor the largest. So, if I can find the smallest and largest, the median is the one that's in the middle.
+
+Let me outline the steps. First, I'll compare a, b, and c. I can check each number to see if it's the smallest, then the next, and so on.
+
+Alternatively, I can use the fact that the median is the number that is greater than or equal to the other two. So, for example, if a is the median, then a >= b and a >= c. Similarly, if b is the median, then b <= a and b <= c. And if c is the median, then c <= a and c <= b.
+
+So, I can check each number in order and see if it satisfies the median condition. Once I find the first number that meets the condition, that's the median.
+
+Let me think about how to implement this. I can check if a is the median by seeing if a >= b and a >= c. If that's true, then return a. If not, then check if b is the median by seeing if b <= a and b <= c. If that's true, return b. Otherwise, c must be the median because it's the only one left.
+
+Wait, but what if two numbers are equal? Like a = b. Then, the median would be a, right? So, in that case, the condition a >= b and a >= c would still hold, so it would correctly return a.
+
+Let me test this logic with some examples.
+
+Example 1: a=3, b=1, c=2. The numbers are 1, 2, 3. The median is 2. Let's see:
+
+Check a=3: 3 >=1 and 3 >=2 → yes. So return 3. Wait, that's not correct. Oh, wait, no. Because in this case, the median is 2, not 3. So my logic is flawed.
+
+Wait, no. Wait, the numbers are 1, 2, 3. The median is 2. So when I check a=3, it's the largest, so it's not the median. Then I check b=1: 1 <=3 and 1 <=2 → yes. So return 1. That's wrong. So my approach is incorrect.
+
+Hmm, that's a problem. So my initial approach of checking each number in order and returning the first that satisfies the median condition is not working in this case.
+
+Wait, maybe I should check all three conditions and see which one is true. Because in the case where a is the median, it's the only one that satisfies a >= b and a >= c. But in the case where b is the median, it's the only one that satisfies b <= a and b <= c. And if c is the median, then it's the only one that satisfies c <= a and c <= b.
+
+So, perhaps I should check each condition and return the first one that is true. But in the case where a is the median, it's the first condition that is true, so it would be returned. But in the earlier example, when a=3, b=1, c=2, the median is 2. So when I check a=3, it's not the median. Then I check b=1, which is the median. So I should return 1, but that's wrong.
+
+Wait, that's a problem. So my approach is incorrect. So I need to find a better way.
+
+Another approach: the median is the number that is neither the smallest nor the largest. So, if I can find the smallest and the largest, then the median is the one that's in the middle.
+
+So, how can I find the smallest and largest without using sorted? Well, I can compare the numbers pairwise.
+
+Let me think: the smallest number is the one that is less than or equal to the other two. Similarly, the largest is greater than or equal to the other two.
+
+So, for the three numbers a, b, c:
+
+- The smallest is the minimum of the three.
+- The largest is the maximum of the three.
+
+Once I have the smallest and largest, the median is the one that is in between.
+
+So, how

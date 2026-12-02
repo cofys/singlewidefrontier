@@ -1,0 +1,16 @@
+Thinking Process:
+
+1.  **Understand the Goal:** The request is to write a Python function `median_of_three(a, b, c)` that calculates the median of the three input numbers (a, b, c).
+2.  **Constraint Check:**
+    *   Must be a Python function.
+    *   Name: `median_of_three`.
+    *   Input: Three numbers (a, b, c).
+    *   Output: The median value.
+    *   Constraint: Do not use `sorted()`.
+    *   Constraint: Code only, no explanation.
+3.  **Define Median:** The median of three numbers is the middle value when they are arranged in ascending order.
+4.  **Determine the Logic (Without `sorted()`):**
+    *   The median is the number that is neither the minimum nor the maximum.
+    *   *Method 1: Comparison Logic (If/Elif/Else)*
+        *   If `a` is between `b` and `c` (inclusive), it's the median.
+        *   If `b` is between `a` and `c` (inclusive),
